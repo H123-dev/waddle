@@ -3,8 +3,6 @@
 A 1v1 Wordle battle game. 
 Backend in Java / Spring Boot, with JWT auth, PostgreSQL and a small browser UI.
 
-**Live:** [here](https://waddle-production-6f43.up.railway.app) · **API docs:** [here](https://waddle-production-6f43.up.railway.app/swagger-ui.html)
-
 ## Features
 - Sign up / sign in with JWT authentication (passwords hashed with BCrypt)
 - Friends: send, accept or reject friend requests
