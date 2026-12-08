@@ -9,7 +9,7 @@ import java.util.Optional;
 public interface WordRepo extends JpaRepository<Word,Long> {
 
 
-    @Query(value = "SELECT * FROM words ORDER BY RANDOM() LIMIT 1", nativeQuery = true)
+    @Query(value = "SELECT * FROM words WHERE is_answer = TRUE ORDER BY RANDOM() LIMIT 1", nativeQuery = true)
     Word getRandomWord();
 
     Optional<Word> findByWord(String word);

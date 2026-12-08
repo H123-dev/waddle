@@ -1,4 +1,10 @@
 HELP.md
+
+PassPassAdmin
+admin@gmail.com
+
+
+
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
